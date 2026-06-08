@@ -1,4 +1,19 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+The Mixed-Use & Sectional Title Investment Engine (Property Sector)
+The Target Industry: Property Developers, Real Estate REITs, and Buy-to-Let Investor Groups (Foreshore, Atlantic Seaboard, City Bowl).
+
+The Reality: Property investment in the CBD is heavily focused on mixed-use skyscrapers and commercial conversions. Developers aren't just selling homes; they are selling yields to semigrators and international buyers who want low-maintenance, short-term rental apartments.
+
+The Project Name: YieldMap Investor Portal
+
+What to Build:
+A dynamic marketing app tailored entirely around property financial modeling.
+
+Features a highly visual "Gross Rental Yield Slider" where prospective buyers input purchase prices to dynamically map projected short-term occupancy (e.g., via Airbnb/Aparthotel metrics) vs. long-term tenant rates.
+
+Includes a specific section mapping local neighborhood gentrification nodes (like Woodstock, Salt River, and the City Bowl fringe), displaying real-time infrastructure growth metrics.
+
+How to Sell It:
+Approach property developers launching new off-plan inner-city projects: "Traditional real estate sites just show pretty pictures. This framework allows you to target serious wealth investors by letting them interactively calculate their exact ROI, tax incentives, and capital growth projections directly on your landing page."
 
 ## Getting Started
 

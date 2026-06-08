@@ -123,7 +123,7 @@ export function YieldMapDashboard() {
                     className={`py-3 px-4 rounded-lg font-semibold transition-all duration-200 border ${
                       investmentStrategy === option.id
                         ? "bg-[#059669] text-white"
-                        : "bg-white border-[#e5e7eb] text-[#2d2d2d] hover:border-[#1e40af]/30"
+                        : "bg-white border-[#e5e7eb] text-[#2d2d2d] hover:border-[#059669]/30"
                     }`}
                   >
                     <div className="text-xs whitespace-pre-line">
